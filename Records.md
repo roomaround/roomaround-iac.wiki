@@ -4,10 +4,14 @@
 
 - [ADR 0001 · 공개 PR에서 AWS 접근 없이 검증한다](https://github.com/roomaround/roomaround-iac/wiki/ADR-0001)
 
-## 태스크별 작업 기록
+## 이슈별 명세·설계·계획
 
-- 2026-12-12 · [신규 개발자가 설계와 작업 이력을 한곳에서 찾을 수 있게 만들기](https://github.com/roomaround/roomaround-iac/blob/main/docs/tasks/2026-12-12-wiki.md)
+- [#1](https://github.com/roomaround/roomaround-iac/issues/1) · [명세 · 개발 브랜치에서 작업 이력과 검증 근거 찾기](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/1/spec.md) · [계획 · 이슈에서 작업 계획과 검증 결과까지 연결하기](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/1/plan.md)
 
-- 2026-12-12 · [macOS에서는 통과한 Terraform 검증이 Linux CI에서 실패한 이유](https://github.com/roomaround/roomaround-iac/blob/main/docs/tasks/2026-12-12-provider-checksums.md)
+## 초기 작업 기록
 
-[작업 기록 작성법](https://github.com/roomaround/roomaround-iac/tree/main/docs/tasks)
+- 2026-12-12 · [신규 개발자가 설계와 작업 이력을 한곳에서 찾을 수 있게 만들기](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/2026-12-12-wiki.md)
+
+- 2026-12-12 · [macOS에서는 통과한 Terraform 검증이 Linux CI에서 실패한 이유](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/2026-12-12-provider-checksums.md)
+
+[작업 기록 작성법](https://github.com/roomaround/roomaround-iac/tree/develop/docs/tasks)
