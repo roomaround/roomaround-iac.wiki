@@ -18,6 +18,8 @@
 
 ## 이슈별 명세·설계·계획
 
+- [#21](https://github.com/roomaround/roomaround-iac/issues/21) · [명세 · 서울 개발 서버 최초 구성 권한](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/21/spec.md) · [설계 · 상태와 리소스 접근을 분리한다](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/21/design.md) · [계획 · 서버 실행 권한 준비](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/21/plan.md)
+
 - [#11](https://github.com/roomaround/roomaround-iac/issues/11) · [명세 · 단일 개발 서버의 장애 신호를 구분한다](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/11/spec.md) · [설계 · 서버와 API 장애 신호를 따로 관측한다](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/11/design.md) · [계획 · 단일 개발 서버의 장애 신호를 구분한다](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/11/plan.md)
 
 - [#10](https://github.com/roomaround/roomaround-iac/issues/10) · [명세 · Caddy로 개발 API만 공개한다](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/10/spec.md) · [설계 · Caddy 한 대로 HTTPS를 종료한다](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/10/design.md) · [계획 · Caddy로 개발 API만 공개한다](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/10/plan.md)
