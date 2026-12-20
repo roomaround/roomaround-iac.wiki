@@ -6,6 +6,8 @@
 
 - [ADR 0006 · Caddy 한 대로 HTTPS를 종료한다](https://github.com/roomaround/roomaround-iac/wiki/ADR-0006)
 
+- [ADR 0005 · 앱과 Flyway의 설정을 버전 단위로 분리한다](https://github.com/roomaround/roomaround-iac/wiki/ADR-0005)
+
 - [ADR 0004 · 이미지 게시와 개발 서버 명령 실행을 별도 역할로 나눈다](https://github.com/roomaround/roomaround-iac/wiki/ADR-0004)
 
 - [ADR 0003 · 앱과 상태 버킷의 수명을 분리한다](https://github.com/roomaround/roomaround-iac/wiki/ADR-0003)
@@ -19,6 +21,8 @@
 - [#11](https://github.com/roomaround/roomaround-iac/issues/11) · [명세 · 단일 개발 서버의 장애 신호를 구분한다](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/11/spec.md) · [설계 · 서버와 API 장애 신호를 따로 관측한다](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/11/design.md) · [계획 · 단일 개발 서버의 장애 신호를 구분한다](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/11/plan.md)
 
 - [#10](https://github.com/roomaround/roomaround-iac/issues/10) · [명세 · Caddy로 개발 API만 공개한다](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/10/spec.md) · [설계 · Caddy 한 대로 HTTPS를 종료한다](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/10/design.md) · [계획 · Caddy로 개발 API만 공개한다](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/10/plan.md)
+
+- [#9](https://github.com/roomaround/roomaround-iac/issues/9) · [명세 · 실행 설정과 이행 계정을 분리한다](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/9/spec.md) · [설계 · 앱과 Flyway의 설정을 버전 단위로 분리한다](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/9/design.md) · [계획 · 실행 설정과 이행 계정을 분리한다](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/9/plan.md)
 
 - [#8](https://github.com/roomaround/roomaround-iac/issues/8) · [명세 · ECR 저장소와 GitHub Actions 배포 권한 분리](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/8/spec.md) · [설계 · ECR 저장소와 GitHub Actions 배포 권한 분리](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/8/design.md) · [계획 · ECR 저장소와 GitHub Actions 배포 권한 분리](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/8/plan.md)
 
