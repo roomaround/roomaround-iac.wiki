@@ -8,6 +8,8 @@
 
 ## 이슈별 명세·설계·계획
 
+- [#7](https://github.com/roomaround/roomaround-iac/issues/7) · [명세 · 개발 VPC와 EC2, 고정 IP 및 SSM 접속 구성](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/7/spec.md) · [설계 · 개발 VPC와 EC2, 고정 IP 및 SSM 접속 구성](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/7/design.md) · [계획 · 개발 VPC와 EC2, 고정 IP 및 SSM 접속 구성](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/7/plan.md)
+
 - [#5](https://github.com/roomaround/roomaround-iac/issues/5) · [명세 · 서울 개발 서버의 선택 기준](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/5/spec.md) · [설계 · 서울 개발 서버의 월 비용과 메모리 검증](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/5/design.md) · [계획 · 서울 개발 서버 준비](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/5/plan.md)
 
 - [#1](https://github.com/roomaround/roomaround-iac/issues/1) · [명세 · 개발 브랜치에서 작업 이력과 검증 근거 찾기](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/1/spec.md) · [계획 · 이슈에서 작업 계획과 검증 결과까지 연결하기](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/1/plan.md)
