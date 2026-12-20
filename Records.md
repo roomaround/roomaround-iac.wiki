@@ -2,11 +2,15 @@
 
 ## 아키텍처 결정 기록
 
+- [ADR 0004 · 이미지 게시와 개발 서버 명령 실행을 별도 역할로 나눈다](https://github.com/roomaround/roomaround-iac/wiki/ADR-0004)
+
 - [ADR 0002 · 서울 개발 서버는 ARM64 micro 한 대로 시작한다](https://github.com/roomaround/roomaround-iac/wiki/ADR-0002)
 
 - [ADR 0001 · 공개 PR에서 AWS 접근 없이 검증한다](https://github.com/roomaround/roomaround-iac/wiki/ADR-0001)
 
 ## 이슈별 명세·설계·계획
+
+- [#8](https://github.com/roomaround/roomaround-iac/issues/8) · [명세 · ECR 저장소와 GitHub Actions 배포 권한 분리](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/8/spec.md) · [설계 · ECR 저장소와 GitHub Actions 배포 권한 분리](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/8/design.md) · [계획 · ECR 저장소와 GitHub Actions 배포 권한 분리](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/8/plan.md)
 
 - [#7](https://github.com/roomaround/roomaround-iac/issues/7) · [명세 · 개발 VPC와 EC2, 고정 IP 및 SSM 접속 구성](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/7/spec.md) · [설계 · 개발 VPC와 EC2, 고정 IP 및 SSM 접속 구성](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/7/design.md) · [계획 · 개발 VPC와 EC2, 고정 IP 및 SSM 접속 구성](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/7/plan.md)
 
