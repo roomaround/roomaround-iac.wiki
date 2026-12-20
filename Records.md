@@ -2,9 +2,13 @@
 
 ## 아키텍처 결정 기록
 
+- [ADR 0002 · 서울 개발 서버는 ARM64 micro 한 대로 시작한다](https://github.com/roomaround/roomaround-iac/wiki/ADR-0002)
+
 - [ADR 0001 · 공개 PR에서 AWS 접근 없이 검증한다](https://github.com/roomaround/roomaround-iac/wiki/ADR-0001)
 
 ## 이슈별 명세·설계·계획
+
+- [#5](https://github.com/roomaround/roomaround-iac/issues/5) · [명세 · 서울 개발 서버의 선택 기준](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/5/spec.md) · [설계 · 서울 개발 서버의 월 비용과 메모리 검증](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/5/design.md) · [계획 · 서울 개발 서버 준비](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/5/plan.md)
 
 - [#1](https://github.com/roomaround/roomaround-iac/issues/1) · [명세 · 개발 브랜치에서 작업 이력과 검증 근거 찾기](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/1/spec.md) · [계획 · 이슈에서 작업 계획과 검증 결과까지 연결하기](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/1/plan.md)
 
