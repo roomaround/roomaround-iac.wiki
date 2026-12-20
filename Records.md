@@ -2,6 +2,8 @@
 
 ## 아키텍처 결정 기록
 
+- [ADR 0007 · 서버와 API 장애 신호를 따로 관측한다](https://github.com/roomaround/roomaround-iac/wiki/ADR-0007)
+
 - [ADR 0006 · Caddy 한 대로 HTTPS를 종료한다](https://github.com/roomaround/roomaround-iac/wiki/ADR-0006)
 
 - [ADR 0004 · 이미지 게시와 개발 서버 명령 실행을 별도 역할로 나눈다](https://github.com/roomaround/roomaround-iac/wiki/ADR-0004)
@@ -13,6 +15,8 @@
 - [ADR 0001 · 공개 PR에서 AWS 접근 없이 검증한다](https://github.com/roomaround/roomaround-iac/wiki/ADR-0001)
 
 ## 이슈별 명세·설계·계획
+
+- [#11](https://github.com/roomaround/roomaround-iac/issues/11) · [명세 · 단일 개발 서버의 장애 신호를 구분한다](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/11/spec.md) · [설계 · 서버와 API 장애 신호를 따로 관측한다](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/11/design.md) · [계획 · 단일 개발 서버의 장애 신호를 구분한다](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/11/plan.md)
 
 - [#10](https://github.com/roomaround/roomaround-iac/issues/10) · [명세 · Caddy로 개발 API만 공개한다](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/10/spec.md) · [설계 · Caddy 한 대로 HTTPS를 종료한다](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/10/design.md) · [계획 · Caddy로 개발 API만 공개한다](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/10/plan.md)
 
