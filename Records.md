@@ -18,6 +18,8 @@
 
 ## 이슈별 명세·설계·계획
 
+- [#30](https://github.com/roomaround/roomaround-iac/issues/30) · [명세 · 개발 CloudWatch와 SNS 운영 경보 적용 준비](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/30/spec.md) · [설계 · 서울 dev 관측 리소스의 적용 경계와 검증 절차](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/30/design.md) · [계획 · 개발 CloudWatch와 SNS 운영 경보 적용 준비](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/30/plan.md)
+
 - [#29](https://github.com/roomaround/roomaround-iac/issues/29) · [명세 · 개발 ECR과 OIDC 배포 권한 실환경 검증](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/29/spec.md) · [계획 · 개발 ECR과 OIDC 배포 권한 실환경 검증](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/29/plan.md)
 
 - [#27](https://github.com/roomaround/roomaround-iac/issues/27) · [명세 · 인프라 작업의 병렬 배정 조건](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/27/spec.md) · [계획 · 인프라 작업 규칙의 적용과 검증](https://github.com/roomaround/roomaround-iac/blob/develop/docs/tasks/27/plan.md)
